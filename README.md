@@ -1,2 +1,2 @@
-# the-decorum-engine
+# the-decorum
 passive aggressive email
